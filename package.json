@@ -29,7 +29,7 @@
     "node": "^26||^24||^22"
   },
   "dependencies": {
-    "hb-lib-tools": "~4.0.0-7",
+    "hb-lib-tools": "~4.0.3",
     "tweetnacl": "~1.0.3"
   },
   "scripts": {
